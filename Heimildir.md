@@ -1,7 +1,10 @@
 # Myndbönd
 https://www.youtube.com/watch?v=dwcT-Dch0bA&ab_channel=Brackeys
+#
 https://www.youtube.com/watch?v=hkaysu1Z-N8&t=742s&ab_channel=Brackeys
+#
 https://www.youtube.com/watch?v=wkKsl1Mfp5M&list=RDCMUCYbK_tjZ2OrIZFBvU6CCMiA&index=2&ab_channel=Brackeys
+#
 https://www.youtube.com/watch?v=jvtFUfJ6CP8&list=RDCMUCYbK_tjZ2OrIZFBvU6CCMiA&index=8&ab_channel=Brackeys
 https://www.youtube.com/watch?v=BLfNP4Sc_iA&list=RDCMUCYbK_tjZ2OrIZFBvU6CCMiA&index=19&ab_channel=Brackeys
 https://www.youtube.com/watch?v=zc8ac_qUXQY&list=RDCMUCYbK_tjZ2OrIZFBvU6CCMiA&index=40&ab_channel=Brackeys
