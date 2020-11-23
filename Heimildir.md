@@ -24,3 +24,5 @@ https://assetstore.unity.com/packages/2d/environments/2d-forest-tileset-pack-too
 https://assetstore.unity.com/packages/2d/free-2d-mega-pack-177430
 #
 https://assetstore.unity.com/packages/2d/textures-materials/tiles/parallax-dusk-mountain-background-53403
+#
+https://assetstore.unity.com/packages/2d/characters/aekashics-librarium-megapack-iii-130410
