@@ -17,4 +17,4 @@ Release: https://github.com/Bjarkikop/Testleikur/releases/tag/v2
 #
 Project: https://github.com/Bjarkikop/Leikjaforritun2/projects/1
 #
-https://clockify.me/shared/5fbbc3282bc1cb18627b6343
+Clockify: https://clockify.me/shared/5fbbc3282bc1cb18627b6343
