@@ -1,1 +1,1 @@
-Welcome to the Leikjaforritun2 wiki!
+[Verkefni 1](https://github.com/Bjarkikop/Leikjaforritun2/wiki/Verkefni1)
